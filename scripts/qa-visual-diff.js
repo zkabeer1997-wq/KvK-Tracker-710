@@ -110,6 +110,7 @@ const ROUTES = [
   { path: '/tools/flamedragon-shop', theme: 'armory', auth: 'member', query: `?member_id=${MEMBER_ID}` },
   { path: '/tools/wavebound-charms', theme: 'armory', auth: 'member', query: `?member_id=${MEMBER_ID}` },
   { path: '/tools/pet-pack-optimizer', theme: 'armory', auth: 'member', query: `?member_id=${MEMBER_ID}` },
+  { path: '/tools/pet-refinement', theme: 'armory', auth: 'member', query: `?member_id=${MEMBER_ID}` },
 
   // theme-console — AdminShell, already unified structurally
   { path: '/admin/dashboard/overview', theme: 'theme-console', auth: 'admin' },

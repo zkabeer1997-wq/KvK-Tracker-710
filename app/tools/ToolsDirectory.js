@@ -11,6 +11,7 @@ const TOOLS = {
   'Hero Gear': [],
   Pets: [
     { key: 'pet-pack-optimizer', event: 'Pet Advancement', title: 'Pet Pack Optimizer', description: 'Enter your material target and inventory, then get the cheapest repeatable week-by-week pack and chest redemption plan.', status: 'New', icon: '/images/pet-pack-compass.svg' },
+    { key: 'pet-refinement', event: 'Pet Refinement', title: 'Pet Refinement: Common Marks Calculator', description: 'Pick your pet, current band and percentage, then see how many Common Refinement Marks it takes to reach your goal band or percentage.', status: 'New', icon: '/images/pet-refinement-marks.svg' },
   ],
   Masters: [],
   'Special Event Shops': [

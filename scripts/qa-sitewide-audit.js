@@ -14,7 +14,7 @@ const ROUTES = [
   '/chronometer', '/gate', '/guides', '/guides/rally-joiner', '/guides/kvk-preparation', '/guides/rally-lead',
   '/events', '/events/castle-battle', '/events/flamedragon-tyrant-battle', '/interest', '/player-record',
   '/forms', '/player-record/form', '/power-profile', '/flamedragon', '/prep-phase-backpack', '/tools',
-  '/tools/adventure-stall', '/tools/charm-pack-optimizer', '/tools/flamedragon-shop', '/tools/pet-pack-optimizer', '/tools/wavebound-charms',
+  '/tools/adventure-stall', '/tools/charm-pack-optimizer', '/tools/flamedragon-shop', '/tools/pet-pack-optimizer', '/tools/pet-refinement', '/tools/wavebound-charms',
   '/admin', '/admin/login', '/admin/dashboard', '/admin/dashboard/overview', '/admin/dashboard/guides', '/admin/dashboard/events',
   '/admin/dashboard/alliances', '/admin/dashboard/form-gates', '/admin/dashboard/member-pins', '/admin/dashboard/interest',
   '/admin/dashboard/prep-ministers', '/admin/dashboard/flamedragon',
